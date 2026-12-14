@@ -91,7 +91,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -I \"C:/VIsual Studio Projects/Framework/tools/claude_board_guard.py\"",
+            "command": "C:/KOR-Operations/kor/kor.exe context --only board --no-log --hook",
             "timeout": 30,
             "statusMessage": "Checking the reply does not contradict the board (the source of truth)"
           }
