@@ -10,7 +10,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"C:/VIsual Studio Projects/Operations/tools/claude_bash_guard.py\"",
+            "command": "C:/KOR-Operations/kor/kor.exe enforce --module \"App Demo Maker\" --only bash --no-log --hook",
             "timeout": 20,
             "statusMessage": "Checking against the repo's hard rules"
           },
@@ -61,7 +61,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"C:/VIsual Studio Projects/Operations/tools/claude_bash_guard.py\"",
+            "command": "C:/KOR-Operations/kor/kor.exe enforce --module \"App Demo Maker\" --only bash --no-log --hook",
             "timeout": 20,
             "statusMessage": "Checking against the repo's hard rules"
           },
