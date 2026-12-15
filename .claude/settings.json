@@ -70,7 +70,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"C:/VIsual Studio Projects/Operations/tools/claude_bash_sample_guard.py\"",
+            "command": "C:/KOR-Operations/kor/kor.exe capture-tool --only sample --hook",
             "timeout": 20,
             "statusMessage": "Marking truncated output as a sample"
           }
@@ -81,7 +81,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"C:/VIsual Studio Projects/Operations/tools/claude_grep_sample_guard.py\"",
+            "command": "C:/KOR-Operations/kor/kor.exe capture-tool --only sample --hook",
             "timeout": 20,
             "statusMessage": "Marking a truncated search as a sample"
           }
