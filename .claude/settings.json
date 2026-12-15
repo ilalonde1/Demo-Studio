@@ -13,7 +13,8 @@
             "command": "C:/KOR-Operations/kor/kor.exe enforce --module \"App Demo Maker\" --only bash,sql-schema,asked --no-log --hook",
             "timeout": 20,
             "statusMessage": "Checking against the repo's hard rules"
-          }        ]
+          }
+        ]
       },
       {
         "matcher": "PowerShell",
@@ -23,7 +24,8 @@
             "command": "C:/KOR-Operations/kor/kor.exe enforce --module \"App Demo Maker\" --only bash,sql-schema,asked --no-log --hook",
             "timeout": 20,
             "statusMessage": "Checking against the repo's hard rules"
-          }        ]
+          }
+        ]
       }
     ],
     "Stop": [
